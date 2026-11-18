@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'">
+  <title>Edit durations</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <form id="form" novalidate>
+    <h1>Durations <span>minutes</span></h1>
+    <label>Focus
+      <input id="focus" type="number" min="1" max="99" step="1" required>
+    </label>
+    <label>Break
+      <input id="break" type="number" min="1" max="99" step="1" required>
+    </label>
+    <label>Long break <small>every 4 sessions</small>
+      <input id="long" type="number" min="1" max="99" step="1" required>
+    </label>
+    <div class="actions">
+      <button type="button" id="cancel" class="ghost">Cancel</button>
+      <button type="submit">Save</button>
+    </div>
+  </form>
+  <script src="settings.js"></script>
+</body>
+</html>
